@@ -1,0 +1,67 @@
+.product-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* để xuống dòng nếu quá dài */
+  gap: 4px; /* khoảng cách giữa các ô */
+  margin: 4px;
+  padding: 0;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  width: 200px;
+  text-align: center;
+  transition: 0.3s;
+  background-color: #fff;
+  margin: 0%;
+}
+
+.product-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+/* ===== BỐ CỤC DANH SÁCH SẢN PHẨM ===== */
+.product-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px; /* khoảng cách giữa các ô */
+  margin: 12px;
+}
+
+/* ===== THẺ SẢN PHẨM ===== */
+.product-card, 
+.card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  width: 220px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+}
+
+.product-card:hover,
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: translateY(-5px);
+}
+
+/* ===== HÌNH ẢNH SẢN PHẨM ===== */
+.product-card img,
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+

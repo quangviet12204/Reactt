@@ -1,0 +1,15 @@
+
+.nav-link.btn {
+  transition: background-color 0.2s;
+}
+.nav-link.btn:hover {
+  background-color: #f1f1f1;
+  cursor: pointer;
+}
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
